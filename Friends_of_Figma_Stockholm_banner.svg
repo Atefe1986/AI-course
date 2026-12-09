@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+  <defs>
+    <pattern id="gingham" x="0" y="420" width="120" height="140" patternUnits="userSpaceOnUse">
+      <rect width="120" height="140" fill="#E07A45"/>
+      <rect x="0"  y="0"   width="40" height="12" fill="#2F5A3A"/>
+      <rect x="40" y="12"  width="80" height="24" fill="#2F5A3A"/>
+      <rect x="0"  y="36"  width="40" height="80" fill="#2F5A3A"/>
+      <rect x="40" y="116" width="80" height="24" fill="#2F5A3A"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="560" fill="#E47C78"/>
+  <rect y="420" width="1600" height="140" fill="url(#gingham)"/>
+  <rect y="416" width="1600" height="5" fill="#E07A45"/>
+
+  <!-- title: Friends of Figma | Stockholm -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="30" text-anchor="middle">
+    <path d="M65 36 H170 Q172 36 172 38 V92 Q172 94 170 94 H65 A29 29 0 0 1 65 36 Z" fill="#1E1E1E"/>
+    <rect x="172" y="36" width="56" height="58" rx="28" fill="#1E1E1E"/>
+    <path d="M230 36 H320 A29 29 0 0 1 320 94 H230 Q228 94 228 92 V38 Q228 36 230 36 Z" fill="#1E1E1E"/>
+    <rect x="356" y="36" width="174" height="58" rx="2" fill="#8B5CF6"/>
+    <text x="110" y="75" fill="#fff">Friends</text>
+    <text x="200" y="75" fill="#fff">of</text>
+    <text x="287" y="75" fill="#fff">Figma</text>
+    <text x="443" y="75" fill="#F5E050">Stockholm</text>
+  </g>
+
+  <!-- decorations -->
+  <g font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" text-anchor="middle">
+    <text x="170" y="290" font-size="105">🎄</text>
+    <text x="520" y="320" font-size="115">☃️</text>
+    <text x="885" y="215" font-size="110">🍷</text>
+    <text x="1505" y="200" font-size="105">❄️</text>
+  </g>
+
+  <circle cx="0" cy="250" r="2.6" fill="#fff" opacity="0.75"/><circle cx="1377" cy="229" r="3.7" fill="#fff" opacity="0.75"/><circle cx="756" cy="158" r="4.3" fill="#fff" opacity="0.75"/><circle cx="225" cy="213" r="13.0" fill="#fff" opacity="0.5"/><circle cx="612" cy="47" r="4.3" fill="#fff" opacity="0.75"/><circle cx="948" cy="311" r="3.1" fill="#fff" opacity="0.75"/><circle cx="493" cy="446" r="3.0" fill="#fff" opacity="0.75"/><circle cx="922" cy="399" r="3.5" fill="#fff" opacity="0.75"/><circle cx="1419" cy="292" r="4.0" fill="#fff" opacity="0.75"/><circle cx="1534" cy="179" r="18.1" fill="#fff" opacity="0.4"/><circle cx="1148" cy="453" r="19.7" fill="#fff" opacity="0.4"/><circle cx="267" cy="448" r="22.4" fill="#fff" opacity="0.4"/><circle cx="1600" cy="448" r="3.1" fill="#fff" opacity="0.75"/><circle cx="985" cy="13" r="23.0" fill="#fff" opacity="0.4"/><circle cx="563" cy="490" r="4.2" fill="#fff" opacity="0.75"/><circle cx="1522" cy="308" r="11.1" fill="#fff" opacity="0.5"/><circle cx="1365" cy="243" r="24.0" fill="#fff" opacity="0.4"/><circle cx="681" cy="454" r="3.1" fill="#fff" opacity="0.75"/><circle cx="77" cy="29" r="8.7" fill="#fff" opacity="0.5"/><circle cx="561" cy="309" r="3.7" fill="#fff" opacity="0.75"/><circle cx="170" cy="212" r="3.9" fill="#fff" opacity="0.75"/><circle cx="881" cy="518" r="4.9" fill="#fff" opacity="0.75"/><circle cx="1590" cy="434" r="10.2" fill="#fff" opacity="0.5"/><circle cx="1378" cy="362" r="3.3" fill="#fff" opacity="0.75"/><circle cx="853" cy="144" r="21.4" fill="#fff" opacity="0.4"/><circle cx="1457" cy="82" r="4.9" fill="#fff" opacity="0.75"/><circle cx="1105" cy="161" r="10.2" fill="#fff" opacity="0.5"/><circle cx="1406" cy="271" r="3.1" fill="#fff" opacity="0.75"/><circle cx="161" cy="447" r="9.6" fill="#fff" opacity="0.5"/><circle cx="1212" cy="191" r="10.6" fill="#fff" opacity="0.5"/><circle cx="1" cy="11" r="3.9" fill="#fff" opacity="0.75"/><circle cx="473" cy="452" r="4.1" fill="#fff" opacity="0.75"/><circle cx="1584" cy="276" r="9.0" fill="#fff" opacity="0.5"/><circle cx="1046" cy="277" r="3.2" fill="#fff" opacity="0.75"/><circle cx="795" cy="349" r="3.3" fill="#fff" opacity="0.75"/><circle cx="786" cy="285" r="4.1" fill="#fff" opacity="0.75"/><circle cx="1306" cy="278" r="9.3" fill="#fff" opacity="0.5"/><circle cx="1237" cy="209" r="3.9" fill="#fff" opacity="0.75"/><circle cx="618" cy="111" r="4.8" fill="#fff" opacity="0.75"/><circle cx="630" cy="92" r="13.0" fill="#fff" opacity="0.5"/><circle cx="1162" cy="135" r="3.1" fill="#fff" opacity="0.75"/><circle cx="499" cy="514" r="11.4" fill="#fff" opacity="0.5"/><circle cx="676" cy="288" r="4.4" fill="#fff" opacity="0.75"/><circle cx="22" cy="439" r="8.1" fill="#fff" opacity="0.5"/><circle cx="1254" cy="272" r="8.1" fill="#fff" opacity="0.5"/><circle cx="1352" cy="546" r="9.5" fill="#fff" opacity="0.5"/><circle cx="269" cy="206" r="5.0" fill="#fff" opacity="0.75"/><circle cx="1202" cy="263" r="3.9" fill="#fff" opacity="0.75"/><circle cx="967" cy="556" r="2.7" fill="#fff" opacity="0.75"/><circle cx="744" cy="538" r="8.4" fill="#fff" opacity="0.5"/><circle cx="926" cy="406" r="11.0" fill="#fff" opacity="0.5"/><circle cx="582" cy="102" r="22.0" fill="#fff" opacity="0.4"/><circle cx="220" cy="310" r="4.1" fill="#fff" opacity="0.75"/><circle cx="1345" cy="15" r="13.2" fill="#fff" opacity="0.5"/><circle cx="1293" cy="432" r="3.0" fill="#fff" opacity="0.75"/><circle cx="1194" cy="434" r="4.3" fill="#fff" opacity="0.75"/><circle cx="1356" cy="212" r="3.8" fill="#fff" opacity="0.75"/><circle cx="312" cy="46" r="4.5" fill="#fff" opacity="0.75"/><circle cx="1573" cy="297" r="23.3" fill="#fff" opacity="0.4"/><circle cx="593" cy="508" r="4.2" fill="#fff" opacity="0.75"/>
+</svg>

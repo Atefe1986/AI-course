@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 980 2010" width="980" height="2010" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" font-family="Segoe UI, system-ui, -apple-system, Roboto, Arial, sans-serif">
+  <title id="t">Wireframe version 4 med markerade ändringar: frågelista och förklaring från AI efter tillgänglighetsgranskningen</title>
+  <desc id="d">1: Bostadsannonsen med knappen Förbered en fråga direkt under nyckeltalet Skuld per kvadratmeter. 2: En panel där köparen förbereder en fråga och kan spara den, kopiera den eller fråga AI. 3: Min frågelista med instruktionen ovanför knappen Kopiera alla frågor. 4: Förklaring från AI där svarets begränsning visas först.</desc>
+  <defs>
+    <clipPath id="skarm"><rect x="0" y="0" width="340" height="720" rx="38"/></clipPath>
+
+    <!-- Bostadsannonsen -->
+    <g id="annons">
+      <rect x="0" y="0" width="340" height="720" fill="#ffffff"/>
+      <rect x="125" y="16" width="90" height="8" rx="4" fill="#c8c8c8"/>
+      <text x="24" y="58" font-size="13" fill="#7a7a7a">9:41</text>
+      <line x1="0" y1="74" x2="340" y2="74" stroke="#e2e2e2" stroke-width="1.5"/>
+
+      <rect x="24" y="90" width="292" height="140" rx="8" fill="#e8e8e8"/>
+      <path d="M24 90 L316 230 M316 90 L24 230" stroke="#cfcfcf" stroke-width="1.5"/>
+      <rect x="146" y="148" width="48" height="24" rx="4" fill="#e8e8e8"/>
+      <text x="170" y="165" text-anchor="middle" font-size="13" fill="#6a6a6a">Bild</text>
+
+      <text x="24" y="272" font-size="24" font-weight="700" fill="#1f1f1f">2 rum och kök</text>
+      <rect x="24" y="288" width="200" height="10" rx="5" fill="#e2e2e2"/>
+      <rect x="24" y="306" width="150" height="10" rx="5" fill="#e2e2e2"/>
+      <line x1="24" y1="334" x2="316" y2="334" stroke="#e2e2e2" stroke-width="1.5"/>
+
+      <text x="24" y="368" font-size="18" font-weight="700" fill="#1f1f1f">Föreningens ekonomi</text>
+      <text x="24" y="398" font-size="15" fill="#1f1f1f">Läs årsredovisningen</text>
+      <line x1="24" y1="402" x2="161" y2="402" stroke="#1f1f1f" stroke-width="1.5"/>
+
+      <rect x="24" y="416" width="292" height="126" rx="12" fill="#fafafa" stroke="#8a8a8a" stroke-width="2"/>
+      <text x="44" y="442" font-size="13" fill="#666666">Ur årsredovisningen</text>
+      <text x="44" y="474" font-size="17" font-weight="600" fill="#1f1f1f">Skuld per kvadratmeter</text>
+      <line x1="44" y1="480" x2="223" y2="480" stroke="#1f1f1f" stroke-width="2"/>
+      <text x="44" y="518" font-size="24" font-weight="700" fill="#1f1f1f">9 500 kr/m²</text>
+      <rect x="190" y="499" width="108" height="26" rx="13" fill="#ffffff" stroke="#6a6a6a" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="244" y="517" text-anchor="middle" font-size="12.5" font-weight="600" fill="#4a4a4a">Exempelvärde</text>
+
+      <!-- Ändring 1: knappen Förbered en fråga direkt under nyckeltalet -->
+      <rect x="24" y="554" width="292" height="52" rx="10" fill="#2f2f2f"/>
+      <text x="170" y="586" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Förbered en fråga</text>
+
+      <rect x="25" y="620" width="290" height="48" rx="10" fill="#ffffff" stroke="#2f2f2f" stroke-width="2"/>
+      <path d="M42 634 H58 M42 644 H58 M42 654 H58" stroke="#2f2f2f" stroke-width="2" stroke-linecap="round"/>
+      <text x="70" y="650" font-size="16" font-weight="600" fill="#1f1f1f">Min frågelista (2)</text>
+      <path d="M294 636 L302 644 L294 652" stroke="#2f2f2f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="24" y="682" width="240" height="8" rx="4" fill="#e2e2e2"/>
+    </g>
+
+    <!-- Nedtonad annons med panel som öppnas nedifrån -->
+    <g id="panel">
+      <use xlink:href="#annons"/>
+      <rect x="0" y="0" width="340" height="720" fill="#000000" fill-opacity="0.35"/>
+      <rect x="0" y="96" width="340" height="660" rx="20" fill="#ffffff"/>
+      <rect x="145" y="108" width="50" height="5" rx="2.5" fill="#bdbdbd"/>
+    </g>
+
+    <g id="bock">
+      <circle cx="0" cy="0" r="11" fill="#2f2f2f"/>
+      <path d="M-5.5 0 L-1.5 4 L5.5 -4" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <rect width="980" height="2010" fill="#f3f3f2"/>
+
+  <!-- ===== Vy 1: Bostadsannonsen ===== -->
+  <circle cx="52" cy="42" r="13" fill="#2f2f2f"/>
+  <text x="52" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <text x="74" y="48" font-size="16" font-weight="600" fill="#3a3a3a">Bostadsannonsen</text>
+  <g transform="translate(40 70)">
+    <g clip-path="url(#skarm)">
+      <use xlink:href="#annons"/>
+      <rect x="120" y="700" width="100" height="5" rx="2.5" fill="#bdbdbd"/>
+    </g>
+    <rect x="0" y="0" width="340" height="720" rx="38" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+  </g>
+
+  <!-- Pil 1 till 2: knappen Förbered en fråga öppnar panelen -->
+  <path d="M388 650 L540 650" stroke="#333333" stroke-width="3" fill="none"/>
+  <path d="M538 640 L554 650 L538 660 Z" fill="#333333"/>
+  <text text-anchor="middle" font-size="13" font-weight="600" fill="#4a4a4a">
+    <tspan x="470" y="614">Förbered</tspan>
+    <tspan x="470" y="632">en fråga</tspan>
+  </text>
+
+  <!-- ===== Vy 2: Förbered en fråga ===== -->
+  <circle cx="572" cy="42" r="13" fill="#2f2f2f"/>
+  <text x="572" y="47" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text x="594" y="48" font-size="16" font-weight="600" fill="#3a3a3a">Förbered en fråga</text>
+  <g transform="translate(560 70)">
+    <g clip-path="url(#skarm)">
+      <use xlink:href="#panel"/>
+      <text x="24" y="150" font-size="22" font-weight="700" fill="#1f1f1f">Skuld per kvadratmeter</text>
+
+      <text x="24" y="186" font-size="15" font-weight="600" fill="#2f2f2f">Din fråga</text>
+      <rect x="24" y="198" width="292" height="94" rx="10" fill="#ffffff" stroke="#4a4a4a" stroke-width="2"/>
+      <text font-size="16" fill="#1f1f1f">
+        <tspan x="40" y="226">Vad betyder skuld per</tspan>
+        <tspan x="40" y="250">kvadratmeter för mig som</tspan>
+        <tspan x="40" y="274">köpare?</tspan>
+      </text>
+      <line x1="101" y1="259" x2="101" y2="279" stroke="#1f1f1f" stroke-width="2"/>
+      <path d="M302 280 L310 272 M294 280 L310 264" stroke="#9a9a9a" stroke-width="1.5"/>
+
+      <rect x="24" y="308" width="292" height="52" rx="10" fill="#2f2f2f"/>
+      <text x="170" y="340" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Spara i min frågelista</text>
+
+      <rect x="25" y="372" width="140" height="46" rx="10" fill="#ffffff" stroke="#2f2f2f" stroke-width="2"/>
+      <text x="95" y="401" text-anchor="middle" font-size="15" font-weight="600" fill="#1f1f1f">Kopiera frågan</text>
+      <rect x="175" y="372" width="140" height="46" rx="10" fill="#ffffff" stroke="#2f2f2f" stroke-width="2"/>
+      <text x="245" y="401" text-anchor="middle" font-size="15" font-weight="600" fill="#1f1f1f">Fråga AI</text>
+
+      <text x="24" y="450" font-size="12.5" font-style="italic" fill="#6a6a6a">Efter sparandet:</text>
+      <rect x="24" y="458" width="292" height="84" rx="8" fill="#ececec" stroke="#2f2f2f" stroke-width="1.5"/>
+      <use xlink:href="#bock" x="46" y="482"/>
+      <text font-size="15" font-weight="700" fill="#1f1f1f">
+        <tspan x="66" y="480">Frågan har sparats i din</tspan>
+        <tspan x="66" y="500">frågelista</tspan>
+      </text>
+      <text x="66" y="528" font-size="15" fill="#1f1f1f">Visa frågelistan</text>
+      <line x1="66" y1="532" x2="163" y2="532" stroke="#1f1f1f" stroke-width="1.5"/>
+
+      <rect x="120" y="700" width="100" height="5" rx="2.5" fill="#bdbdbd"/>
+    </g>
+    <rect x="0" y="0" width="340" height="720" rx="38" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+  </g>
+
+  <!-- Pil 2 till 3: Visa frågelistan (går under vy 2 så att den inte korsar pil 1 till 2) -->
+  <path d="M640 798 L640 880 L300 880 L300 932" stroke="#333333" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M290 930 L300 946 L310 930 Z" fill="#333333"/>
+  <text x="652" y="846" font-size="13" font-weight="600" fill="#4a4a4a">Visa frågelistan</text>
+
+  <!-- Streckad pil 1 till 3: Min frågelista (2) -->
+  <path d="M230 798 L230 932" stroke="#6a6a6a" stroke-width="2.5" fill="none" stroke-dasharray="7 5"/>
+  <path d="M221 930 L230 946 L239 930 Z" fill="#6a6a6a"/>
+  <text x="240" y="846" font-size="13" font-weight="600" fill="#5a5a5a">Min frågelista (2)</text>
+
+  <!-- Pil 2 till 4: Fråga AI -->
+  <path d="M805 798 L805 932" stroke="#333333" stroke-width="3" fill="none"/>
+  <path d="M795 930 L805 946 L815 930 Z" fill="#333333"/>
+  <text x="817" y="866" font-size="13" font-weight="600" fill="#4a4a4a">Fråga AI</text>
+
+  <!-- Pil 4 tillbaka till 2 -->
+  <path d="M908 1562 L940 1562 L940 320 L922 320" stroke="#333333" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <path d="M924 310 L908 320 L924 330 Z" fill="#333333"/>
+  <text transform="translate(960 930) rotate(-90)" text-anchor="middle" font-size="13" font-weight="600" fill="#4a4a4a">Tillbaka till min fråga</text>
+
+  <!-- ===== Vy 3: Min frågelista ===== -->
+  <circle cx="52" cy="910" r="13" fill="#2f2f2f"/>
+  <text x="52" y="915" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+  <text x="74" y="916" font-size="16" font-weight="600" fill="#3a3a3a">Min frågelista</text>
+  <g transform="translate(40 950)">
+    <g clip-path="url(#skarm)">
+      <use xlink:href="#panel"/>
+      <text x="24" y="148" font-size="22" font-weight="700" fill="#1f1f1f">Min frågelista</text>
+      <text x="24" y="172" font-size="14" fill="#5a5a5a">För annonsen 2 rum och kök</text>
+
+      <!-- Fråga 1 -->
+      <rect x="24" y="188" width="292" height="130" rx="12" fill="#fafafa" stroke="#8a8a8a" stroke-width="1.5"/>
+      <rect x="40" y="202" width="168" height="24" rx="12" fill="#e4e4e4"/>
+      <text x="124" y="219" text-anchor="middle" font-size="12.5" font-weight="600" fill="#3a3a3a">Skuld per kvadratmeter</text>
+      <text font-size="15" fill="#1f1f1f">
+        <tspan x="40" y="250">Vad betyder skuld per kvadratmeter</tspan>
+        <tspan x="40" y="270">för mig som köpare?</tspan>
+      </text>
+      <g font-size="13" font-weight="600" fill="#1f1f1f" text-anchor="middle">
+        <rect x="40" y="284" width="80" height="26" rx="6" fill="#ffffff" stroke="#4a4a4a" stroke-width="1.5"/>
+        <text x="80" y="302">Redigera</text>
+        <rect x="130" y="284" width="80" height="26" rx="6" fill="#ffffff" stroke="#4a4a4a" stroke-width="1.5"/>
+        <text x="170" y="302">Kopiera</text>
+        <rect x="220" y="284" width="80" height="26" rx="6" fill="#ffffff" stroke="#4a4a4a" stroke-width="1.5"/>
+        <text x="260" y="302">Ta bort</text>
+      </g>
+
+      <!-- Fråga 2 -->
+      <rect x="24" y="330" width="292" height="130" rx="12" fill="#fafafa" stroke="#8a8a8a" stroke-width="1.5"/>
+      <rect x="40" y="344" width="112" height="24" rx="12" fill="#e4e4e4"/>
+      <text x="96" y="361" text-anchor="middle" font-size="12.5" font-weight="600" fill="#3a3a3a">Underhållsplan</text>
+      <text font-size="15" fill="#1f1f1f">
+        <tspan x="40" y="392">Vilka större renoveringar planerar</tspan>
+        <tspan x="40" y="412">föreningen de närmaste åren?</tspan>
+      </text>
+      <g font-size="13" font-weight="600" fill="#1f1f1f" text-anchor="middle">
+        <rect x="40" y="426" width="80" height="26" rx="6" fill="#ffffff" stroke="#4a4a4a" stroke-width="1.5"/>
+        <text x="80" y="444">Redigera</text>
+        <rect x="130" y="426" width="80" height="26" rx="6" fill="#ffffff" stroke="#4a4a4a" stroke-width="1.5"/>
+        <text x="170" y="444">Kopiera</text>
+        <rect x="220" y="426" width="80" height="26" rx="6" fill="#ffffff" stroke="#4a4a4a" stroke-width="1.5"/>
+        <text x="260" y="444">Ta bort</text>
+      </g>
+
+      <!-- Ändring 2: instruktionen före kopieringen -->
+      <text font-size="14" fill="#3a3a3a">
+        <tspan x="24" y="490">Kopiera frågorna och klistra in dem i ett</tspan>
+        <tspan x="24" y="508">meddelande till någon du vill be om hjälp.</tspan>
+      </text>
+
+      <rect x="24" y="522" width="292" height="52" rx="10" fill="#2f2f2f"/>
+      <text x="170" y="554" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">Kopiera alla frågor</text>
+
+      <rect x="24" y="588" width="292" height="40" rx="8" fill="#ececec" stroke="#2f2f2f" stroke-width="1.5"/>
+      <use xlink:href="#bock" x="46" y="608"/>
+      <text x="66" y="613" font-size="15" font-weight="700" fill="#1f1f1f">Frågorna har kopierats</text>
+
+      <rect x="120" y="700" width="100" height="5" rx="2.5" fill="#bdbdbd"/>
+    </g>
+    <rect x="0" y="0" width="340" height="720" rx="38" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+  </g>
+
+  <!-- ===== Vy 4: Fråga AI ===== -->
+  <circle cx="572" cy="910" r="13" fill="#2f2f2f"/>
+  <text x="572" y="915" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text>
+  <text x="594" y="916" font-size="16" font-weight="600" fill="#3a3a3a">Fråga AI</text>
+  <g transform="translate(560 950)">
+    <g clip-path="url(#skarm)">
+      <use xlink:href="#panel"/>
+      <text x="24" y="148" font-size="22" font-weight="700" fill="#1f1f1f">Fråga AI</text>
+
+      <rect x="24" y="162" width="292" height="66" rx="10" fill="#ececec"/>
+      <text x="40" y="182" font-size="12.5" font-weight="600" fill="#5a5a5a">Din fråga</text>
+      <text font-size="15" fill="#1f1f1f">
+        <tspan x="40" y="202">Vad betyder skuld per kvadratmeter</tspan>
+        <tspan x="40" y="220">för mig som köpare?</tspan>
+      </text>
+
+      <rect x="24" y="242" width="292" height="330" rx="12" fill="#fafafa" stroke="#8a8a8a" stroke-width="1.5"/>
+      <rect x="40" y="256" width="140" height="24" rx="12" fill="#2f2f2f"/>
+      <text x="110" y="273" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">Förklaring från AI</text>
+
+      <!-- Ändring 3: svarets begränsning först, samma färgpar #3a3a3a på #ffffff -->
+      <rect x="40" y="292" width="260" height="66" rx="8" fill="#ffffff" stroke="#6a6a6a" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text font-size="13.5" fill="#3a3a3a">
+        <tspan x="52" y="311">Det här är en allmän förklaring. AI</tspan>
+        <tspan x="52" y="329">har inga uppgifter om hur mycket</tspan>
+        <tspan x="52" y="347">just den här föreningen har lånat.</tspan>
+      </text>
+
+      <text font-size="15" fill="#1f1f1f">
+        <tspan x="40" y="382">Skuld per kvadratmeter visar</tspan>
+        <tspan x="40" y="402">hur mycket föreningen har lånat,</tspan>
+        <tspan x="40" y="422">delat med bostädernas yta. Ett</tspan>
+        <tspan x="40" y="442">högt värde kan göra att avgiften</tspan>
+        <tspan x="40" y="462">höjs om räntan stiger.</tspan>
+      </text>
+      <text font-size="15" font-weight="700" fill="#1f1f1f">
+        <tspan x="40" y="494">Du kan fråga mäklaren eller</tspan>
+        <tspan x="40" y="513">föreningen:</tspan>
+      </text>
+      <text font-size="14.5" fill="#1f1f1f">
+        <tspan x="40" y="536">• Hur stora är föreningens lån?</tspan>
+        <tspan x="40" y="556">• Planeras avgiften att höjas?</tspan>
+      </text>
+
+      <rect x="25" y="586" width="290" height="52" rx="10" fill="#ffffff" stroke="#2f2f2f" stroke-width="2"/>
+      <text x="170" y="618" text-anchor="middle" font-size="17" font-weight="600" fill="#1f1f1f">Tillbaka till min fråga</text>
+
+      <rect x="120" y="700" width="100" height="5" rx="2.5" fill="#bdbdbd"/>
+    </g>
+    <rect x="0" y="0" width="340" height="720" rx="38" fill="none" stroke="#2b2b2b" stroke-width="3"/>
+  </g>
+
+  <!-- ===== Markeringar av ändringarna (numrerade som i Mina 3 ändringar) ===== -->
+  <g fill="none" stroke="#9b4a08" stroke-width="3">
+    <rect x="593" y="1237" width="274" height="76" rx="12"/>
+    <rect x="56" y="616" width="308" height="68" rx="12"/>
+    <rect x="56" y="1418" width="308" height="52" rx="12"/>
+  </g>
+  <g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="586" cy="1240" r="14" fill="#9b4a08"/><text x="586" y="1245">1</text>
+    <circle cx="56" cy="616" r="14" fill="#9b4a08"/><text x="56" y="621">2</text>
+    <circle cx="56" cy="1418" r="14" fill="#9b4a08"/><text x="56" y="1423">3</text>
+  </g>
+
+  <!-- ===== Förklaring ===== -->
+  <rect x="40" y="1730" width="900" height="260" rx="12" fill="#ffffff" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64" y="1772" font-size="18" font-weight="700" fill="#1f1f1f">Ändringar från version 3 till version 4</text>
+  <g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+    <circle cx="76" cy="1812" r="14" fill="#9b4a08"/><text x="76" y="1817">1</text>
+    <circle cx="76" cy="1872" r="14" fill="#9b4a08"/><text x="76" y="1877">2</text>
+    <circle cx="76" cy="1932" r="14" fill="#9b4a08"/><text x="76" y="1937">3</text>
+  </g>
+  <g font-size="15" fill="#1f1f1f">
+    <text><tspan x="102" y="1817" font-weight="700">Fråga AI: </tspan><tspan>svarets begränsning ligger nu först i svarsrutan, direkt under Förklaring från AI.</tspan></text>
+    <text x="102" y="1838" fill="#3a3a3a">Före: rutan låg efter förklaringen. Ny text. Samma färgpar, #3a3a3a på #ffffff (11,375:1).</text>
+    <text><tspan x="102" y="1877" font-weight="700">Bostadsannonsen: </tspan><tspan>ny knapp Förbered en fråga direkt under nyckeltalet Skuld per kvadratmeter.</tspan></text>
+    <text x="102" y="1898" fill="#3a3a3a">Före: bara det understrukna begreppet ledde till vy 2. Pilen till vy 2 utgår nu från knappen.</text>
+    <text><tspan x="102" y="1937" font-weight="700">Min frågelista: </tspan><tspan>instruktionen står nu ovanför Kopiera alla frågor, med ny text.</tspan></text>
+    <text x="102" y="1958" fill="#3a3a3a">Före: den stod under bekräftelsen Frågorna har kopierats och syntes först efter kopieringen.</text>
+  </g>
+</svg>

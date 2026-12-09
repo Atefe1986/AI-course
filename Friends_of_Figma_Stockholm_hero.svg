@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <defs>
+    <pattern id="gingham" x="0" y="690" width="120" height="140" patternUnits="userSpaceOnUse">
+      <rect width="120" height="140" fill="#E07A45"/>
+      <rect x="0"  y="0"   width="40" height="12" fill="#2F5A3A"/>
+      <rect x="40" y="12"  width="80" height="24" fill="#2F5A3A"/>
+      <rect x="0"  y="36"  width="40" height="80" fill="#2F5A3A"/>
+      <rect x="40" y="116" width="80" height="24" fill="#2F5A3A"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="#E47C78"/>
+
+  <!-- Stockholm skyline silhouette -->
+  <g fill="#C9625F">
+    <path d="M0 690 V635 L20.5 617 L41 635 V690 Z"/><path d="M41 690 V626 L65 608 L89 626 V690 Z"/><path d="M89 690 V617 L116.5 599 L144 617 V690 Z"/><path d="M144 690 V608 L175 590 L206 608 V690 Z"/>
+    <!-- Riddarholmen church with open spire -->
+    <rect x="170" y="625" width="90" height="65"/>
+    <rect x="196" y="590" width="34" height="40"/>
+    <path d="M194 590 L213 548 L232 590 Z"/>
+    <path d="M260 690 V608 L291 590 L322 608 V690 Z"/><path d="M322 690 V643 L341.5 625 L361 643 V690 Z"/><path d="M361 690 V634 L384 616 L407 634 V690 Z"/><path d="M407 690 V625 L433.5 607 L460 625 V690 Z"/><path d="M460 690 V616 L490 598 L520 616 V690 Z"/><path d="M520 690 V607 L538.5 589 L557 607 V690 Z"/><path d="M557 690 V642 L579 624 L601 642 V690 Z"/>
+    <!-- City Hall: hall, corner turret, tower -->
+    <rect x="600" y="625" width="290" height="65"/>
+    <rect x="622" y="600" width="26" height="25"/>
+    <path d="M618 600 L635 580 L652 600 Z"/>
+    <rect x="890" y="505" width="60" height="185"/>
+    <path d="M885 505 L902 484 L938 484 L955 505 Z"/>
+    <rect x="911" y="462" width="18" height="22"/>
+    <rect x="918" y="448" width="4" height="14"/>
+    <path d="M950 690 V607 L968.5 589 L987 607 V690 Z"/><path d="M987 690 V642 L1009 624 L1031 642 V690 Z"/><path d="M1031 690 V633 L1056.5 615 L1082 633 V690 Z"/><path d="M1082 690 V624 L1111 606 L1140 624 V690 Z"/><path d="M1140 690 V615 L1157.5 597 L1175 615 V690 Z"/><path d="M1175 690 V606 L1196 588 L1217 606 V690 Z"/>
+  </g>
+  <!-- City Hall arches + gold three crowns -->
+  <g fill="#E47C78" opacity="0.55">
+    <path d="M622 690 V662 a10 10 0 0 1 20 0 V690 Z"/><path d="M662 690 V662 a10 10 0 0 1 20 0 V690 Z"/>
+    <path d="M702 690 V662 a10 10 0 0 1 20 0 V690 Z"/><path d="M742 690 V662 a10 10 0 0 1 20 0 V690 Z"/>
+    <path d="M782 690 V662 a10 10 0 0 1 20 0 V690 Z"/><path d="M822 690 V662 a10 10 0 0 1 20 0 V690 Z"/>
+    <path d="M909 560 V538 a5 5 0 0 1 10 0 V560 Z"/><path d="M921 560 V538 a5 5 0 0 1 10 0 V560 Z"/>
+  </g>
+  <g fill="#F2C94C">
+    <path d="M902 446 v-11 l4 5 l3 -8 l3 8 l4 -5 v11 Z"/>
+    <path d="M913 434 v-11 l4 5 l3 -8 l3 8 l4 -5 v11 Z"/>
+    <path d="M924 446 v-11 l4 5 l3 -8 l3 8 l4 -5 v11 Z"/>
+  </g>
+
+  <!-- gingham ground -->
+  <rect y="690" width="1200" height="210" fill="url(#gingham)"/>
+  <rect y="686" width="1200" height="6" fill="#E07A45"/>
+
+  <!-- decorations kept at the edges -->
+  <g font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" text-anchor="middle">
+    <text x="125" y="320" font-size="110">🎄</text>
+    <text x="1095" y="230" font-size="105">❄️</text>
+    <text x="1085" y="430" font-size="95">🍷</text>
+    <text x="1100" y="690" font-size="115">☃️</text>
+  </g>
+
+  <circle cx="0" cy="23" r="4.6" fill="#fff" opacity="0.75"/><circle cx="304" cy="32" r="4.8" fill="#fff" opacity="0.75"/><circle cx="135" cy="716" r="3.5" fill="#fff" opacity="0.75"/><circle cx="723" cy="716" r="4.2" fill="#fff" opacity="0.75"/><circle cx="554" cy="107" r="3.1" fill="#fff" opacity="0.75"/><circle cx="44" cy="83" r="27.5" fill="#fff" opacity="0.3"/><circle cx="1182" cy="605" r="4.0" fill="#fff" opacity="0.75"/><circle cx="327" cy="34" r="15.9" fill="#fff" opacity="0.45"/><circle cx="563" cy="291" r="5.5" fill="#fff" opacity="0.75"/><circle cx="968" cy="544" r="11.4" fill="#fff" opacity="0.45"/><circle cx="831" cy="325" r="3.3" fill="#fff" opacity="0.75"/><circle cx="958" cy="627" r="5.5" fill="#fff" opacity="0.75"/><circle cx="447" cy="16" r="5.0" fill="#fff" opacity="0.75"/><circle cx="771" cy="137" r="5.1" fill="#fff" opacity="0.75"/><circle cx="48" cy="795" r="5.5" fill="#fff" opacity="0.75"/><circle cx="1164" cy="432" r="28.8" fill="#fff" opacity="0.3"/><circle cx="1185" cy="393" r="3.1" fill="#fff" opacity="0.75"/><circle cx="88" cy="725" r="4.4" fill="#fff" opacity="0.75"/><circle cx="573" cy="319" r="4.7" fill="#fff" opacity="0.75"/><circle cx="430" cy="686" r="9.7" fill="#fff" opacity="0.45"/><circle cx="643" cy="133" r="5.3" fill="#fff" opacity="0.75"/><circle cx="907" cy="438" r="4.1" fill="#fff" opacity="0.75"/><circle cx="810" cy="804" r="6.0" fill="#fff" opacity="0.75"/><circle cx="111" cy="284" r="4.6" fill="#fff" opacity="0.75"/><circle cx="742" cy="293" r="4.6" fill="#fff" opacity="0.75"/><circle cx="193" cy="273" r="6.0" fill="#fff" opacity="0.75"/><circle cx="593" cy="354" r="4.3" fill="#fff" opacity="0.75"/><circle cx="687" cy="877" r="11.9" fill="#fff" opacity="0.45"/><circle cx="739" cy="361" r="6.0" fill="#fff" opacity="0.75"/><circle cx="1078" cy="535" r="4.4" fill="#fff" opacity="0.75"/><circle cx="1097" cy="881" r="4.4" fill="#fff" opacity="0.75"/><circle cx="840" cy="862" r="28.7" fill="#fff" opacity="0.3"/><circle cx="783" cy="665" r="10.9" fill="#fff" opacity="0.45"/><circle cx="951" cy="393" r="4.1" fill="#fff" opacity="0.75"/><circle cx="144" cy="658" r="11.8" fill="#fff" opacity="0.45"/><circle cx="984" cy="97" r="4.4" fill="#fff" opacity="0.75"/><circle cx="1185" cy="856" r="15.3" fill="#fff" opacity="0.45"/><circle cx="903" cy="720" r="13.5" fill="#fff" opacity="0.45"/><circle cx="971" cy="724" r="4.9" fill="#fff" opacity="0.75"/><circle cx="1058" cy="498" r="5.9" fill="#fff" opacity="0.75"/><circle cx="1016" cy="136" r="15.7" fill="#fff" opacity="0.45"/><circle cx="695" cy="589" r="5.5" fill="#fff" opacity="0.75"/><circle cx="455" cy="470" r="3.5" fill="#fff" opacity="0.75"/><circle cx="145" cy="706" r="26.6" fill="#fff" opacity="0.3"/><circle cx="500" cy="225" r="4.3" fill="#fff" opacity="0.75"/><circle cx="454" cy="67" r="12.5" fill="#fff" opacity="0.45"/><circle cx="490" cy="221" r="5.1" fill="#fff" opacity="0.75"/><circle cx="708" cy="74" r="26.7" fill="#fff" opacity="0.3"/><circle cx="613" cy="181" r="5.3" fill="#fff" opacity="0.75"/><circle cx="1149" cy="233" r="5.5" fill="#fff" opacity="0.75"/><circle cx="478" cy="778" r="27.3" fill="#fff" opacity="0.3"/><circle cx="601" cy="158" r="3.1" fill="#fff" opacity="0.75"/><circle cx="945" cy="656" r="4.8" fill="#fff" opacity="0.75"/><circle cx="366" cy="54" r="5.6" fill="#fff" opacity="0.75"/><circle cx="1037" cy="849" r="14.6" fill="#fff" opacity="0.45"/><circle cx="1160" cy="173" r="27.3" fill="#fff" opacity="0.3"/><circle cx="1041" cy="26" r="12.4" fill="#fff" opacity="0.45"/><circle cx="554" cy="234" r="4.8" fill="#fff" opacity="0.75"/><circle cx="736" cy="768" r="3.5" fill="#fff" opacity="0.75"/><circle cx="988" cy="61" r="4.9" fill="#fff" opacity="0.75"/><circle cx="867" cy="823" r="4.0" fill="#fff" opacity="0.75"/><circle cx="56" cy="539" r="3.8" fill="#fff" opacity="0.75"/>
+
+  <!-- compact Figma-style mark: same height as the pills -->
+  <g transform="translate(253 85)">
+    <path d="M33.3 0 H16.7 A16.7 16.7 0 0 0 16.7 33.3 H33.3 Z" fill="#E2562E"/>
+    <path d="M33.3 0 H50 A16.7 16.7 0 0 1 50 33.3 H33.3 Z" fill="#F08A7A"/>
+    <path d="M33.3 33.3 H16.7 A16.7 16.7 0 0 0 16.7 66.7 H33.3 Z" fill="#9B5CF0"/>
+    <circle cx="50" cy="50" r="16.7" fill="#5AABF5"/>
+    <path d="M16.7 66.7 H33.3 V83.3 A16.7 16.7 0 0 1 0 83.3 A16.7 16.7 0 0 1 16.7 66.7 Z" fill="#5DBB7F"/>
+  </g>
+
+  <!-- Friends of Figma -->
+  <g transform="translate(0 45)" font-family="'Segoe UI', Arial, sans-serif" font-size="56" text-anchor="middle">
+    <path d="M386 40 H592 Q596 40 596 44 V136 Q596 140 592 140 H386 A50 50 0 0 1 386 40 Z" fill="#1E1E1E"/>
+    <rect x="596" y="40" width="110" height="100" rx="50" fill="#1E1E1E"/>
+    <path d="M710 40 H896 A50 50 0 0 1 896 140 H710 Q706 140 706 136 V44 Q706 40 710 40 Z" fill="#1E1E1E"/>
+    <text x="470" y="110" fill="#fff">Friends</text>
+    <text x="651" y="110" fill="#fff">of</text>
+    <text x="818" y="110" fill="#fff">Figma</text>
+    <!-- Stockholm tag -->
+    <g transform="rotate(-3 641 205)">
+      <rect x="466" y="160" width="350" height="90" rx="6" fill="#8B5CF6"/>
+      <text x="641" y="224" font-size="56" font-weight="600" fill="#F5E050">Stockholm</text>
+    </g>
+  </g>
+</svg>

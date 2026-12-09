@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <pattern id="gingham" x="0" y="640" width="120" height="144" patternUnits="userSpaceOnUse">
+      <rect width="120" height="144" fill="#E07A45"/>
+      <!-- rows: 16, 24, 80, 24 | cols: 40, 80 ; dark where (col+row) is even -->
+      <rect x="0"  y="0"   width="40" height="16" fill="#2F5A3A"/>
+      <rect x="40" y="16"  width="80" height="24" fill="#2F5A3A"/>
+      <rect x="0"  y="40"  width="40" height="80" fill="#2F5A3A"/>
+      <rect x="40" y="120" width="80" height="24" fill="#2F5A3A"/>
+    </pattern>
+  </defs>
+
+  <!-- sky + checkered ground -->
+  <rect width="1600" height="900" fill="#E47C78"/>
+  <rect y="640" width="1600" height="260" fill="url(#gingham)"/>
+  <rect y="636" width="1600" height="6" fill="#E07A45"/>
+
+  <!-- emoji decorations -->
+  <g font-family="'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif" text-anchor="middle">
+    <text x="205" y="430" font-size="150">🎄</text>
+    <text x="400" y="610" font-size="140">☃️</text>
+    <text x="1240" y="420" font-size="130">🍷</text>
+    <text x="1440" y="270" font-size="150">❄️</text>
+  </g>
+
+  <!-- Friends of Figma | Stockholm title -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="58" text-anchor="middle">
+    <path d="M95 50 H296 Q300 50 300 54 V156 Q300 160 296 160 H95 A55 55 0 0 1 95 50 Z" fill="#1E1E1E"/>
+    <rect x="300" y="50" width="112" height="110" rx="55" fill="#1E1E1E"/>
+    <path d="M416 50 H585 A55 55 0 0 1 585 160 H416 Q412 160 412 156 V54 Q412 50 416 50 Z" fill="#1E1E1E"/>
+    <rect x="665" y="50" width="340" height="110" rx="4" fill="#8B5CF6"/>
+    <text x="180" y="125" fill="#fff">Friends</text>
+    <text x="356" y="125" fill="#fff">of</text>
+    <text x="518" y="125" fill="#fff">Figma</text>
+    <text x="835" y="125" fill="#F5E050">Stockholm</text>
+  </g>
+
+  <!-- snow (behind the sticker so the logo stays clean) -->
+  <circle cx="0" cy="829" r="3.8" fill="#fff" opacity="0.75"/><circle cx="1167" cy="479" r="6.0" fill="#fff" opacity="0.75"/><circle cx="1208" cy="489" r="16.4" fill="#fff" opacity="0.45"/><circle cx="1307" cy="218" r="5.8" fill="#fff" opacity="0.75"/><circle cx="1117" cy="48" r="14.7" fill="#fff" opacity="0.45"/><circle cx="1476" cy="727" r="5.1" fill="#fff" opacity="0.75"/><circle cx="1477" cy="620" r="15.8" fill="#fff" opacity="0.45"/><circle cx="1459" cy="818" r="4.3" fill="#fff" opacity="0.75"/><circle cx="1339" cy="299" r="4.2" fill="#fff" opacity="0.75"/><circle cx="686" cy="265" r="33.8" fill="#fff" opacity="0.3"/><circle cx="1167" cy="790" r="4.1" fill="#fff" opacity="0.75"/><circle cx="897" cy="458" r="3.8" fill="#fff" opacity="0.75"/><circle cx="1454" cy="49" r="4.4" fill="#fff" opacity="0.75"/><circle cx="1063" cy="832" r="3.7" fill="#fff" opacity="0.75"/><circle cx="649" cy="255" r="4.7" fill="#fff" opacity="0.75"/><circle cx="532" cy="478" r="12.3" fill="#fff" opacity="0.45"/><circle cx="1450" cy="412" r="16.4" fill="#fff" opacity="0.45"/><circle cx="1015" cy="465" r="5.8" fill="#fff" opacity="0.75"/><circle cx="1503" cy="357" r="12.5" fill="#fff" opacity="0.45"/><circle cx="939" cy="316" r="4.6" fill="#fff" opacity="0.75"/><circle cx="1272" cy="790" r="6.3" fill="#fff" opacity="0.75"/><circle cx="124" cy="366" r="3.3" fill="#fff" opacity="0.75"/><circle cx="1594" cy="198" r="11.4" fill="#fff" opacity="0.45"/><circle cx="731" cy="534" r="6.7" fill="#fff" opacity="0.75"/><circle cx="1415" cy="802" r="38.7" fill="#fff" opacity="0.3"/><circle cx="1218" cy="248" r="4.0" fill="#fff" opacity="0.75"/><circle cx="122" cy="1" r="12.3" fill="#fff" opacity="0.45"/><circle cx="1186" cy="440" r="12.4" fill="#fff" opacity="0.45"/><circle cx="1411" cy="212" r="6.6" fill="#fff" opacity="0.75"/><circle cx="189" cy="440" r="6.7" fill="#fff" opacity="0.75"/><circle cx="1019" cy="830" r="6.6" fill="#fff" opacity="0.75"/><circle cx="301" cy="872" r="16.8" fill="#fff" opacity="0.45"/><circle cx="426" cy="200" r="5.3" fill="#fff" opacity="0.75"/><circle cx="84" cy="692" r="17.1" fill="#fff" opacity="0.45"/><circle cx="797" cy="29" r="6.7" fill="#fff" opacity="0.75"/><circle cx="209" cy="619" r="26.5" fill="#fff" opacity="0.3"/><circle cx="1413" cy="775" r="39.4" fill="#fff" opacity="0.3"/><circle cx="1224" cy="378" r="5.9" fill="#fff" opacity="0.75"/><circle cx="1412" cy="358" r="4.6" fill="#fff" opacity="0.75"/><circle cx="1419" cy="503" r="5.5" fill="#fff" opacity="0.75"/><circle cx="1176" cy="302" r="14.2" fill="#fff" opacity="0.45"/><circle cx="318" cy="281" r="39.9" fill="#fff" opacity="0.3"/><circle cx="1012" cy="785" r="28.8" fill="#fff" opacity="0.3"/><circle cx="1032" cy="122" r="5.2" fill="#fff" opacity="0.75"/><circle cx="1234" cy="851" r="3.7" fill="#fff" opacity="0.75"/><circle cx="715" cy="149" r="15.2" fill="#fff" opacity="0.45"/><circle cx="898" cy="456" r="13.6" fill="#fff" opacity="0.45"/><circle cx="1201" cy="23" r="5.2" fill="#fff" opacity="0.75"/><circle cx="324" cy="651" r="3.9" fill="#fff" opacity="0.75"/><circle cx="1055" cy="386" r="6.1" fill="#fff" opacity="0.75"/><circle cx="1317" cy="824" r="35.5" fill="#fff" opacity="0.3"/><circle cx="1534" cy="23" r="16.0" fill="#fff" opacity="0.45"/><circle cx="1158" cy="808" r="3.5" fill="#fff" opacity="0.75"/><circle cx="128" cy="97" r="3.0" fill="#fff" opacity="0.75"/><circle cx="968" cy="851" r="3.5" fill="#fff" opacity="0.75"/><circle cx="324" cy="607" r="4.8" fill="#fff" opacity="0.75"/><circle cx="1590" cy="380" r="17.7" fill="#fff" opacity="0.45"/><circle cx="635" cy="375" r="3.9" fill="#fff" opacity="0.75"/><circle cx="1292" cy="877" r="6.7" fill="#fff" opacity="0.75"/><circle cx="814" cy="110" r="5.4" fill="#fff" opacity="0.75"/><circle cx="273" cy="70" r="5.6" fill="#fff" opacity="0.75"/><circle cx="890" cy="433" r="27.1" fill="#fff" opacity="0.3"/><circle cx="661" cy="283" r="3.0" fill="#fff" opacity="0.75"/><circle cx="662" cy="82" r="6.7" fill="#fff" opacity="0.75"/><circle cx="1244" cy="688" r="6.4" fill="#fff" opacity="0.75"/><circle cx="1540" cy="721" r="15.7" fill="#fff" opacity="0.45"/><circle cx="557" cy="366" r="5.0" fill="#fff" opacity="0.75"/><circle cx="908" cy="650" r="16.3" fill="#fff" opacity="0.45"/><circle cx="1166" cy="796" r="19.9" fill="#fff" opacity="0.45"/><circle cx="701" cy="438" r="39.7" fill="#fff" opacity="0.3"/>
+
+  <!-- the sticker, with a white die-cut edge -->
+  <g transform="translate(386 130) scale(1.5)">
+    <rect x="66" y="44" width="420" height="272" rx="50" fill="#fff"/>
+    <g id="sticker">
+    <!-- sticker base -->
+    <rect x="72" y="50" width="408" height="260" rx="44" fill="#0b0d10" stroke="#23272e" stroke-width="5"/>
+
+    <!-- Figma-style logo -->
+    <g>
+      <path d="M181 97 H148 A33 33 0 0 0 148 163 H181 Z" fill="#E2562E"/>
+      <path d="M181 97 H214 A33 33 0 0 1 214 163 H181 Z" fill="#E87B6C"/>
+      <path d="M181 163 H148 A33 33 0 0 0 148 229 H181 Z" fill="#9B5CF0"/>
+      <circle cx="214" cy="196" r="33" fill="#5AABF5"/>
+      <path d="M148 229 H181 V262 A33 33 0 0 1 115 262 A33 33 0 0 1 148 229 Z" fill="#5DBB7F"/>
+    </g>
+
+    <!-- Stockholm City Hall (Stadshuset) line art -->
+    <g fill="#0b0d10" stroke="#fff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <!-- main hall -->
+      <rect x="262" y="150" width="136" height="46"/>
+      <!-- small corner tower -->
+      <rect x="274" y="132" width="17" height="18"/>
+      <path d="M272 132 L282.5 119 L293 132 Z"/>
+      <!-- big tower -->
+      <rect x="398" y="112" width="36" height="84"/>
+      <path d="M395 112 L405 99 L427 99 L437 112 Z"/>
+      <rect x="410" y="88" width="12" height="11"/>
+      <line x1="416" y1="88" x2="416" y2="80"/>
+    </g>
+    <!-- arched windows -->
+    <g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round">
+      <path d="M276 190 V175 a6 6 0 0 1 12 0 V190"/>
+      <path d="M300 190 V175 a6 6 0 0 1 12 0 V190"/>
+      <path d="M324 190 V175 a6 6 0 0 1 12 0 V190"/>
+      <path d="M348 190 V175 a6 6 0 0 1 12 0 V190"/>
+      <path d="M372 190 V175 a6 6 0 0 1 12 0 V190"/>
+      <path d="M409 140 V128 a3.5 3.5 0 0 1 7 0 V140"/>
+      <path d="M417 140 V128 a3.5 3.5 0 0 1 7 0 V140"/>
+      <path d="M411 172 V162 a5 5 0 0 1 10 0 V172"/>
+    </g>
+    <!-- three crowns (Tre Kronor) -->
+    <g fill="#F2C94C">
+      <path d="M402 78 l0 -8 l3 4 l2 -6 l2 6 l3 -4 l0 8 Z"/>
+      <path d="M411 70 l0 -8 l3 4 l2 -6 l2 6 l3 -4 l0 8 Z"/>
+      <path d="M420 78 l0 -8 l3 4 l2 -6 l2 6 l3 -4 l0 8 Z"/>
+    </g>
+
+    <!-- archipelago ferry -->
+    <g>
+      <rect x="347" y="196" width="16" height="16" rx="2" fill="#4F7FE0" stroke="#fff" stroke-width="3"/>
+      <rect x="296" y="210" width="128" height="30" rx="7" fill="#fff"/>
+      <g fill="#0b0d10">
+        <rect x="307" y="218" width="15" height="11" rx="2"/>
+        <rect x="329" y="218" width="15" height="11" rx="2"/>
+        <rect x="351" y="218" width="15" height="11" rx="2"/>
+        <rect x="373" y="218" width="15" height="11" rx="2"/>
+        <rect x="395" y="218" width="15" height="11" rx="2"/>
+      </g>
+      <path d="M262 238 H456 L438 262 H282 Z" fill="#4F7FE0" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>
+      <line x1="284" y1="249" x2="438" y2="249" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- water -->
+    <g fill="none" stroke="#4F8DF5" stroke-width="6" stroke-linecap="round">
+      <path d="M258 274 q12 -9 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0"/>
+    </g>
+
+    
+  </g>
+  </g>
+</svg>

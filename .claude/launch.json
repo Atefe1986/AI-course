@@ -1,0 +1,18 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "prototyp",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "Stitch_Bostadsklar_BRF_Guide", "run", "dev"],
+      "port": 5173
+    },
+    {
+      "name": "prototyp-5174",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["Stitch_Bostadsklar_BRF_Guide/server.mjs"],
+      "env": { "PORT": "5174" },
+      "port": 5174
+    }
+  ]
+}
